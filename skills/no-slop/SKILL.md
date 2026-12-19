@@ -23,6 +23,6 @@ EOF
 
 If the active Python environment lacks `slopometer`, run it on the fly or install it. If you cannot, tell the user and stop.
 
-Check any prose you write or edit with `slopometer` before finishing, prioritizing higher-weight findings. Treat flags as symptoms. Revise isolated spans, or rewrite a high-scoring passage from the facts instead of patching words to game the score. Stop once remaining flags are genuine false positives or deliberate trade-offs. Do not force zero or casually dismiss real flags.
+Prioritize higher-weight findings and treat them as symptoms. Revise isolated spans, or rewrite a high-scoring passage from the facts rather than patching words to game the score. Stop when only genuine false positives or deliberate trade-offs remain, without forcing zero or casually dismissing real flags.
 
-Keep technical facts, code blocks, exact API or CLI names, useful nuance, and natural voice. Never cut substance or mechanically chop sentences. Reread the result as a reader because a low score does not guarantee clear prose. Mention scores or kept flags when noteworthy or when asked.
+Preserve technical facts, code blocks, exact API or CLI names, useful nuance, and natural voice rather than cutting substance or mechanically chopping sentences. Reread the final text for clarity since a low score does not guarantee good prose. Mention scores or kept flags when noteworthy or when asked.
